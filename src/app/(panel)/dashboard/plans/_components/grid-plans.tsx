@@ -27,7 +27,7 @@ export function GridPlans(){
                             ))} 
                         </ul>
                         <div className="mt-4">
-                            <p className="text-gray-600">{plan.oldPrice}</p>
+                            <p className="text-gray-600 line-through mr-2">{plan.oldPrice}</p>
                             <p className="text-black text-2xl font-bold">{plan.price}</p>
                         </div>
                     </CardContent>
